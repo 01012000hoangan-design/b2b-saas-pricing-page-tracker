@@ -1,0 +1,13 @@
+name: "b2b-saas-pricing-page-tracker"
+description: "Extract visible price tokens, value metric, free tier & AI add-on flags from a SaaS pricing page."
+inputs:
+  domain:
+    description: "Target domain to inspect"
+    required: true
+    default: "linear.app"
+runs:
+  using: "composite"
+  steps:
+    - name: Run b2b-saas-pricing-page-tracker CLI
+      shell: bash
+      run: python "${{ github.action_path }}/cli.py" "${{ inputs.domain }}"
