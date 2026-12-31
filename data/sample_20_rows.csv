@@ -1,21 +1,21 @@
 record_type,run_date,vendor,domain,category,price_count,free_tier,enterprise_custom,ai_gated,severity_or_status,summary,pricing_url
+DIFF_EVENT,2026-12-31,Grafana Cloud,grafana.com,DevTools,,,,,Critical,"Before: [$0, $0.00, $0.01, $0.02, $0.05, $0.07] -> After: [$0, $1, $3, $5, $6, $7] (free_tier removed (True -> False); price floor/ceiling jump ($0.01-$51 -> $1-$91); enterprise_custom: True -> False; per_seat: True -> False; usage_credits: True -> False)",https://grafana.com/pricing/
+DIFF_EVENT,2026-12-31,Render,render.com,Hosting,,,,,Critical,"Before: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.05] -> After: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.05] (free_tier removed (True -> False); price floor/ceiling jump ($0.01-$15 -> $0.01-$20))",https://render.com/pricing
 DIFF_EVENT,2026-12-30,Grafana Cloud,grafana.com,DevTools,,,,,Critical,"Before: [$0, $1, $2, $3, $4, $5] -> After: [$0, $0.00, $0.01, $0.02, $0.05, $0.07] (ai_gated introduced (False -> True); price floor/ceiling jump ($1-$9 -> $0.01-$51); enterprise_custom: False -> True; per_seat: False -> True; usage_credits: False -> True)",https://grafana.com/pricing/
 DIFF_EVENT,2026-12-30,Loops,loops.so,Email/CRM,,,,,Medium,"Before: [$0, $49, $49/mo] -> After: [$0, $1,19, $1,59, $1,99, $2,39, $2,79] (prices +17/-0; quotas +19/-0)",https://loops.so/pricing
 DIFF_EVENT,2026-12-30,Better Stack,betterstack.com,DevTools,,,,,Medium,"Before: [$0, $0.00, $0.01, $0.02, $0.04, $0.05] -> After: [$0, $0.00, $0.01, $0.02, $0.03, $0.04] (prices +22/-22)",https://betterstack.com/pricing
-DIFF_EVENT,2026-12-30,Klaviyo,klaviyo.com,Email/CRM,,,,,Medium,"Before: [$5, $10, $20] -> After: [$10, $20] (prices +0/-1)",https://www.klaviyo.com/pricing
-DIFF_EVENT,2026-12-30,Fly.io,fly.io,Hosting,,,,,Critical,"Before: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.04] -> After: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.04] (unlimited quota removed)",https://fly.io/pricing/
-SNAPSHOT,2026-12-30,1Password,1password.com,Security,18,True,True,True,captured,Captured 18 price tokens,https://1password.com/pricing/business
-SNAPSHOT,2026-12-30,ActiveCampaign,activecampaign.com,Email/CRM,0,False,True,True,captured,Captured 0 price tokens,https://www.activecampaign.com/pricing
-SNAPSHOT,2026-12-30,Ahrefs,ahrefs.com,Analytics,6,False,True,False,captured,Captured 6 price tokens,https://ahrefs.com/pricing
-SNAPSHOT,2026-12-30,Airbyte,airbyte.com,DevTools,7,True,True,False,captured,Captured 7 price tokens,https://airbyte.com/pricing
-SNAPSHOT,2026-12-30,Airtable,airtable.com,Collaboration,2,True,True,False,captured,Captured 2 price tokens,https://www.airtable.com/pricing
-SNAPSHOT,2026-12-30,Amplitude,amplitude.com,Analytics,2,True,True,False,captured,Captured 2 price tokens,https://amplitude.com/pricing
-SNAPSHOT,2026-12-30,Anthropic,anthropic.com,AI/ML,5,False,True,False,captured,Captured 5 price tokens,https://www.anthropic.com/pricing
-SNAPSHOT,2026-12-30,Apify,apify.com,Automation,40,True,True,True,captured,Captured 40 price tokens,https://apify.com/pricing
-SNAPSHOT,2026-12-30,Apollo.io,apollo.io,Email/CRM,1,False,True,True,captured,Captured 1 price tokens,https://www.apollo.io/pricing
-SNAPSHOT,2026-12-30,Asana,asana.com,Collaboration,5,True,True,False,captured,Captured 5 price tokens,https://asana.com/pricing
-SNAPSHOT,2026-12-30,Auth0,auth0.com,Security,4,True,True,False,captured,Captured 4 price tokens,https://auth0.com/pricing
-SNAPSHOT,2026-12-30,Better Stack,betterstack.com,DevTools,40,True,True,False,captured,Captured 40 price tokens,https://betterstack.com/pricing
-SNAPSHOT,2026-12-30,Bitwarden,bitwarden.com,Security,0,True,True,False,captured,Captured 0 price tokens,https://bitwarden.com/pricing/business/
-SNAPSHOT,2026-12-30,Brevo,brevo.com,Email/CRM,6,True,True,False,captured,Captured 6 price tokens,https://www.brevo.com/pricing/
-SNAPSHOT,2026-12-30,Bubble,bubble.io,Automation,0,True,False,False,captured,Captured 0 price tokens,https://bubble.io/pricing
+SNAPSHOT,2026-12-31,1Password,1password.com,Security,18,True,True,True,captured,Captured 18 price tokens,https://1password.com/pricing/business
+SNAPSHOT,2026-12-31,ActiveCampaign,activecampaign.com,Email/CRM,0,False,True,True,captured,Captured 0 price tokens,https://www.activecampaign.com/pricing
+SNAPSHOT,2026-12-31,Ahrefs,ahrefs.com,Analytics,6,False,True,False,captured,Captured 6 price tokens,https://ahrefs.com/pricing
+SNAPSHOT,2026-12-31,Airbyte,airbyte.com,DevTools,7,True,True,False,captured,Captured 7 price tokens,https://airbyte.com/pricing
+SNAPSHOT,2026-12-31,Airtable,airtable.com,Collaboration,2,True,True,False,captured,Captured 2 price tokens,https://www.airtable.com/pricing
+SNAPSHOT,2026-12-31,Amplitude,amplitude.com,Analytics,2,True,True,False,captured,Captured 2 price tokens,https://amplitude.com/pricing
+SNAPSHOT,2026-12-31,Anthropic,anthropic.com,AI/ML,5,False,True,False,captured,Captured 5 price tokens,https://www.anthropic.com/pricing
+SNAPSHOT,2026-12-31,Apify,apify.com,Automation,40,True,True,True,captured,Captured 40 price tokens,https://apify.com/pricing
+SNAPSHOT,2026-12-31,Apollo.io,apollo.io,Email/CRM,1,False,True,True,captured,Captured 1 price tokens,https://www.apollo.io/pricing
+SNAPSHOT,2026-12-31,Asana,asana.com,Collaboration,5,True,True,False,captured,Captured 5 price tokens,https://asana.com/pricing
+SNAPSHOT,2026-12-31,Auth0,auth0.com,Security,4,True,True,False,captured,Captured 4 price tokens,https://auth0.com/pricing
+SNAPSHOT,2026-12-31,Better Stack,betterstack.com,DevTools,40,True,True,False,captured,Captured 40 price tokens,https://betterstack.com/pricing
+SNAPSHOT,2026-12-31,Bitwarden,bitwarden.com,Security,0,True,True,False,captured,Captured 0 price tokens,https://bitwarden.com/pricing/business/
+SNAPSHOT,2026-12-31,Brevo,brevo.com,Email/CRM,6,True,True,False,captured,Captured 6 price tokens,https://www.brevo.com/pricing/
+SNAPSHOT,2026-12-31,Bubble,bubble.io,Automation,0,True,False,False,captured,Captured 0 price tokens,https://bubble.io/pricing
