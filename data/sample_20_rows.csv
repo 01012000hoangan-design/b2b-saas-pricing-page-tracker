@@ -1,21 +1,21 @@
 record_type,run_date,vendor,domain,category,price_count,free_tier,enterprise_custom,ai_gated,severity_or_status,summary,pricing_url
+DIFF_EVENT,2027-01-01,Grafana Cloud,grafana.com,DevTools,,,,,Critical,"Before: [$0, $1, $3, $5, $6, $7] -> After: [$0, $0.00, $0.01, $0.02, $0.05, $0.07] (ai_gated introduced (False -> True); enterprise_custom: False -> True; per_seat: False -> True; usage_credits: False -> True)",https://grafana.com/pricing/
+DIFF_EVENT,2027-01-01,Render,render.com,Hosting,,,,,Medium,"Before: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.05] -> After: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.05] (prices +2/-2; quotas +1/-1)",https://render.com/pricing
 DIFF_EVENT,2026-12-31,Grafana Cloud,grafana.com,DevTools,,,,,Critical,"Before: [$0, $0.00, $0.01, $0.02, $0.05, $0.07] -> After: [$0, $1, $3, $5, $6, $7] (free_tier removed (True -> False); price floor/ceiling jump ($0.01-$51 -> $1-$91); enterprise_custom: True -> False; per_seat: True -> False; usage_credits: True -> False)",https://grafana.com/pricing/
 DIFF_EVENT,2026-12-31,Render,render.com,Hosting,,,,,Critical,"Before: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.05] -> After: [$0.00, $0/mo, $0.01, $0.02, $0.03, $0.05] (free_tier removed (True -> False); price floor/ceiling jump ($0.01-$15 -> $0.01-$20))",https://render.com/pricing
 DIFF_EVENT,2026-12-30,Grafana Cloud,grafana.com,DevTools,,,,,Critical,"Before: [$0, $1, $2, $3, $4, $5] -> After: [$0, $0.00, $0.01, $0.02, $0.05, $0.07] (ai_gated introduced (False -> True); price floor/ceiling jump ($1-$9 -> $0.01-$51); enterprise_custom: False -> True; per_seat: False -> True; usage_credits: False -> True)",https://grafana.com/pricing/
-DIFF_EVENT,2026-12-30,Loops,loops.so,Email/CRM,,,,,Medium,"Before: [$0, $49, $49/mo] -> After: [$0, $1,19, $1,59, $1,99, $2,39, $2,79] (prices +17/-0; quotas +19/-0)",https://loops.so/pricing
-DIFF_EVENT,2026-12-30,Better Stack,betterstack.com,DevTools,,,,,Medium,"Before: [$0, $0.00, $0.01, $0.02, $0.04, $0.05] -> After: [$0, $0.00, $0.01, $0.02, $0.03, $0.04] (prices +22/-22)",https://betterstack.com/pricing
-SNAPSHOT,2026-12-31,1Pa*** [LOCKED_PRO_SAMPLE_ROW],1pa*** [LOCKED_PRO_SAMPLE_ROW],Security,18,True,True,True,captured,Captured 18 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Act*** [LOCKED_PRO_SAMPLE_ROW],act*** [LOCKED_PRO_SAMPLE_ROW],Email/CRM,0,False,True,True,captured,Captured 0 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Ahr*** [LOCKED_PRO_SAMPLE_ROW],ahr*** [LOCKED_PRO_SAMPLE_ROW],Analytics,6,False,True,False,captured,Captured 6 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Air*** [LOCKED_PRO_SAMPLE_ROW],air*** [LOCKED_PRO_SAMPLE_ROW],DevTools,7,True,True,False,captured,Captured 7 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Air*** [LOCKED_PRO_SAMPLE_ROW],air*** [LOCKED_PRO_SAMPLE_ROW],Collaboration,2,True,True,False,captured,Captured 2 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Amp*** [LOCKED_PRO_SAMPLE_ROW],amp*** [LOCKED_PRO_SAMPLE_ROW],Analytics,2,True,True,False,captured,Captured 2 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Ant*** [LOCKED_PRO_SAMPLE_ROW],ant*** [LOCKED_PRO_SAMPLE_ROW],AI/ML,5,False,True,False,captured,Captured 5 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Api*** [LOCKED_PRO_SAMPLE_ROW],api*** [LOCKED_PRO_SAMPLE_ROW],Automation,40,True,True,True,captured,Captured 40 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Apo*** [LOCKED_PRO_SAMPLE_ROW],apo*** [LOCKED_PRO_SAMPLE_ROW],Email/CRM,1,False,True,True,captured,Captured 1 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Asa*** [LOCKED_PRO_SAMPLE_ROW],asa*** [LOCKED_PRO_SAMPLE_ROW],Collaboration,5,True,True,False,captured,Captured 5 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Aut*** [LOCKED_PRO_SAMPLE_ROW],aut*** [LOCKED_PRO_SAMPLE_ROW],Security,4,True,True,False,captured,Captured 4 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Bet*** [LOCKED_PRO_SAMPLE_ROW],bet*** [LOCKED_PRO_SAMPLE_ROW],DevTools,40,True,True,False,captured,Captured 40 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Bit*** [LOCKED_PRO_SAMPLE_ROW],bit*** [LOCKED_PRO_SAMPLE_ROW],Security,0,True,True,False,captured,Captured 0 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Bre*** [LOCKED_PRO_SAMPLE_ROW],bre*** [LOCKED_PRO_SAMPLE_ROW],Email/CRM,6,True,True,False,captured,Captured 6 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
-SNAPSHOT,2026-12-31,Bub*** [LOCKED_PRO_SAMPLE_ROW],bub*** [LOCKED_PRO_SAMPLE_ROW],Automation,0,True,False,False,captured,Captured 0 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,1Pa*** [LOCKED_PRO_SAMPLE_ROW],1pa*** [LOCKED_PRO_SAMPLE_ROW],Security,18,True,True,True,captured,Captured 18 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Act*** [LOCKED_PRO_SAMPLE_ROW],act*** [LOCKED_PRO_SAMPLE_ROW],Email/CRM,0,False,True,True,captured,Captured 0 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Ahr*** [LOCKED_PRO_SAMPLE_ROW],ahr*** [LOCKED_PRO_SAMPLE_ROW],Analytics,6,False,True,False,captured,Captured 6 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Air*** [LOCKED_PRO_SAMPLE_ROW],air*** [LOCKED_PRO_SAMPLE_ROW],DevTools,7,True,True,False,captured,Captured 7 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Air*** [LOCKED_PRO_SAMPLE_ROW],air*** [LOCKED_PRO_SAMPLE_ROW],Collaboration,2,True,True,False,captured,Captured 2 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Amp*** [LOCKED_PRO_SAMPLE_ROW],amp*** [LOCKED_PRO_SAMPLE_ROW],Analytics,2,True,True,False,captured,Captured 2 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Ant*** [LOCKED_PRO_SAMPLE_ROW],ant*** [LOCKED_PRO_SAMPLE_ROW],AI/ML,5,False,True,False,captured,Captured 5 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Api*** [LOCKED_PRO_SAMPLE_ROW],api*** [LOCKED_PRO_SAMPLE_ROW],Automation,40,True,True,True,captured,Captured 40 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Apo*** [LOCKED_PRO_SAMPLE_ROW],apo*** [LOCKED_PRO_SAMPLE_ROW],Email/CRM,1,False,True,True,captured,Captured 1 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Asa*** [LOCKED_PRO_SAMPLE_ROW],asa*** [LOCKED_PRO_SAMPLE_ROW],Collaboration,5,True,True,False,captured,Captured 5 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Aut*** [LOCKED_PRO_SAMPLE_ROW],aut*** [LOCKED_PRO_SAMPLE_ROW],Security,4,True,True,False,captured,Captured 4 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Bet*** [LOCKED_PRO_SAMPLE_ROW],bet*** [LOCKED_PRO_SAMPLE_ROW],DevTools,40,True,True,False,captured,Captured 40 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Bit*** [LOCKED_PRO_SAMPLE_ROW],bit*** [LOCKED_PRO_SAMPLE_ROW],Security,0,True,True,False,captured,Captured 0 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Bre*** [LOCKED_PRO_SAMPLE_ROW],bre*** [LOCKED_PRO_SAMPLE_ROW],Email/CRM,6,True,True,False,captured,Captured 6 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
+SNAPSHOT,2027-01-01,Bub*** [LOCKED_PRO_SAMPLE_ROW],bub*** [LOCKED_PRO_SAMPLE_ROW],Automation,0,True,False,False,captured,Captured 0 price tokens,htt*** [LOCKED_PRO_SAMPLE_ROW]
