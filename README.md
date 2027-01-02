@@ -1,6 +1,6 @@
 # b2b-saas-pricing-page-tracker
 
-> Daily B2B SaaS pricing & packaging diff CSV dataset + zero-dep live SaaS pricing & value-metric analyzer CLI & GitHub Action.
+> AveraField · PriceWatch — Daily B2B SaaS pricing & packaging diff CSV dataset + zero-dep live SaaS pricing & value-metric analyzer CLI & Action.
 
 **Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
